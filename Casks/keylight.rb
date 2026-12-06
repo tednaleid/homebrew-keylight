@@ -1,6 +1,6 @@
 cask "keylight" do
-  version "0.1.0"
-  sha256 "5f1e766a8467c1101d9317382eab5ba65bce6387d9d8aaca17f2ad78bf558003"
+  version "0.1.1"
+  sha256 "951cadc9f16a4c903b1b391cbded8759b71b96508ea8bb6e28c5825e332dc894"
 
   url "https://github.com/tednaleid/keylight/releases/download/#{version}/keylight-#{version}.dmg"
   name "Keylight"
